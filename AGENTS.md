@@ -1,7 +1,7 @@
 # Scientific Report Generator - Claude Code Agents
 
 Specialized subagents in `.claude/agents/` turn a code repository into a scientific
-report. This file is the agent operating contract (loaded via `CLAUDE.md`).
+report. This file is the agent operating contract.
 
 ## Operating rules
 
