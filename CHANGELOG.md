@@ -79,7 +79,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
-- Adopted the repo-baseline hardening: actions allowlist with
+- Adopted the internal baseline hardening: actions allowlist with
   `sha_pinning_required`, gitleaks secret scanning, secret-scanning push
   protection, and a signed-commit ruleset.
 - CodeQL static analysis of the GitHub Actions workflows.
