@@ -58,6 +58,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
+- `AGENT_REQUESTS.md`: escalation now goes through GitHub Issues, as the escalation
+  table in qte77/qte77's `AGENTS.md` describes
 - Empty CSL stubs (`apa.csl`, `chicago-author-date.csl`); CI actionlint step.
 - `mkdocs.yaml` — MkDocs site dropped; `docs/` stays GitHub-rendered (#23).
 - Unwired TODO agent specs (`.claude/agents/TODO/asset-processor.md`,

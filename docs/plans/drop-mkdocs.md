@@ -15,8 +15,7 @@ README's audience-segmented links already route to it. `mkdocs.yaml` is inert
 2. Tidy `docs/*.md` front-matter: drop the `title:` key and restore a body `# H1`
    (MD041 is disabled and MD025 is satisfied by a single body H1). Keep the other
    metadata (`category`, `version`, `created`, `updated`) if useful.
-3. Remove the "live docs site / GitHub Pages deploy" items from `docs/roadmap.md`
-   and `AGENT_REQUESTS.md`.
+3. Remove the "live docs site / GitHub Pages deploy" items from `docs/roadmap.md`.
 4. No README change needed — it already links to `docs/*.md` directly.
 
 ## Verification
